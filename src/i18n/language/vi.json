@@ -1,0 +1,40 @@
+{
+  "login": {
+    "title": "Tiếng Việt Đăng nhập",
+    "yhm": "Tên người dùng",
+    "yx": "Email",
+    "sjh": "Số điện thoại",
+    "phone": "Số điện thoại",
+    "password": "Mật khẩu",
+    "qsryhm": "Vui lòng nhập tên người dùng",
+    "qsryxdz": "Vui lòng nhập địa chỉ email",
+    "qsrsjh": "Vui lòng nhập số điện thoại",
+    "qsrmm": "Vui lòng nhập mật khẩu",
+    "yxgsyw": "Vui lòng nhập đúng định dạng email",
+    "mmcdbnxysw": "Độ dài mật khẩu không được ít hơn 4 ký tự",
+    "dlcg": "Đăng nhập thành công",
+    "remember": "Ghi nhớ tôi",
+    "forgot": "Quên mật khẩu?",
+    "submit": "Đăng nhập",
+    "noAccount": "Không có tài khoản?",
+    "register": "Đăng ký ngay",
+    "phonePlaceholder": "Vui lòng nhập số điện thoại",
+    "passwordPlaceholder": "Vui lòng nhập mật khẩu"
+  },
+  "app": {
+    "title": "Dự án Stock PC",
+    "clickCount": "Số lần nhấp",
+    "placeholder": "Vui lòng nhập nội dung"
+  },
+  "components": {
+    "elementPlus": "Thành phần Element Plus",
+    "vant": "Thành phần Vant",
+    "vantButton": "Nút Vant"
+  },
+  "features": {
+    "vue": "Vue 3 + TypeScript",
+    "elementPlus": "Element Plus",
+    "vant": "Vant",
+    "tailwind": "Tailwind CSS"
+  }
+}

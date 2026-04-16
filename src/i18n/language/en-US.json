@@ -1,0 +1,40 @@
+{
+  "login": {
+    "title": "User Login",
+    "yhm": "Username",
+    "yx": "Email",
+    "sjh": "Phone Number",
+    "phone": "Phone Number",
+    "password": "Password",
+    "qsryhm": "Please enter username",
+    "qsryxdz": "Please enter email address",
+    "qsrsjh": "Please enter phone number",
+    "qsrmm": "Please enter password",
+    "yxgsyw": "Please enter a valid email format",
+    "mmcdbnxysw": "Password must be at least 4 characters",
+    "dlcg": "Login successful",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "submit": "Login",
+    "noAccount": "Don't have an account?",
+    "register": "Register now",
+    "phonePlaceholder": "Please enter phone number",
+    "passwordPlaceholder": "Please enter password"
+  },
+  "app": {
+    "title": "Stock PC Project",
+    "clickCount": "Click Count",
+    "placeholder": "Please enter content"
+  },
+  "components": {
+    "elementPlus": "Element Plus Components",
+    "vant": "Vant Components",
+    "vantButton": "Vant Button"
+  },
+  "features": {
+    "vue": "Vue 3 + TypeScript",
+    "elementPlus": "Element Plus",
+    "vant": "Vant",
+    "tailwind": "Tailwind CSS"
+  }
+}

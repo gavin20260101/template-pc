@@ -1,0 +1,40 @@
+{
+  "login": {
+    "title": "用户登录",
+    "yhm": "用户名",
+    "yx": "邮箱",
+    "sjh": "手机号",
+    "phone": "手机号",
+    "password": "密码",
+    "qsryhm": "请输入用户名",
+    "qsryxdz": "请输入邮箱地址",
+    "qsrsjh": "请输入手机号",
+    "qsrmm": "请输入密码",
+    "yxgsyw": "请输入正确的邮箱格式",
+    "mmcdbnxysw": "密码长度不能小于4位",
+    "dlcg": "登录成功",
+    "remember": "记住我",
+    "forgot": "忘记密码？",
+    "submit": "登录",
+    "noAccount": "还没有账号？",
+    "register": "立即注册",
+    "phonePlaceholder": "请输入手机号",
+    "passwordPlaceholder": "请输入密码"
+  },
+  "app": {
+    "title": "Stock PC 项目",
+    "clickCount": "点击次数",
+    "placeholder": "请输入内容"
+  },
+  "components": {
+    "elementPlus": "Element Plus 组件",
+    "vant": "Vant 组件",
+    "vantButton": "Vant 按钮"
+  },
+  "features": {
+    "vue": "Vue 3 + TypeScript",
+    "elementPlus": "Element Plus",
+    "vant": "Vant",
+    "tailwind": "Tailwind CSS"
+  }
+}

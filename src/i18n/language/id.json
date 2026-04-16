@@ -1,0 +1,40 @@
+{
+  "login": {
+    "title": "Bahasa Indonesia Login",
+    "yhm": "Nama Pengguna",
+    "yx": "Email",
+    "sjh": "Nomor Telepon",
+    "phone": "Nomor Telepon",
+    "password": "Kata Sandi",
+    "qsryhm": "Harap masukkan nama pengguna",
+    "qsryxdz": "Harap masukkan alamat email",
+    "qsrsjh": "Harap masukkan nomor telepon",
+    "qsrmm": "Harap masukkan kata sandi",
+    "yxgsyw": "Harap masukkan format email yang benar",
+    "mmcdbnxysw": "Panjang kata sandi tidak boleh kurang dari 4 karakter",
+    "dlcg": "Login berhasil",
+    "remember": "Ingat saya",
+    "forgot": "Lupa kata sandi?",
+    "submit": "Masuk",
+    "noAccount": "Tidak punya akun?",
+    "register": "Daftar sekarang",
+    "phonePlaceholder": "Harap masukkan nomor telepon",
+    "passwordPlaceholder": "Harap masukkan kata sandi"
+  },
+  "app": {
+    "title": "Proyek Stock PC",
+    "clickCount": "Jumlah klik",
+    "placeholder": "Harap masukkan konten"
+  },
+  "components": {
+    "elementPlus": "Komponen Element Plus",
+    "vant": "Komponen Vant",
+    "vantButton": "Tombol Vant"
+  },
+  "features": {
+    "vue": "Vue 3 + TypeScript",
+    "elementPlus": "Element Plus",
+    "vant": "Vant",
+    "tailwind": "Tailwind CSS"
+  }
+}

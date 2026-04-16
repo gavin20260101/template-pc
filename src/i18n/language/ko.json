@@ -1,0 +1,40 @@
+{
+  "login": {
+    "title": "한국어 로그인",
+    "yhm": "사용자 이름",
+    "yx": "이메일",
+    "sjh": "전화 번호",
+    "phone": "전화 번호",
+    "password": "비밀번호",
+    "qsryhm": "사용자 이름을 입력해 주세요",
+    "qsryxdz": "이메일 주소를 입력해 주세요",
+    "qsrsjh": "전화 번호를 입력해 주세요",
+    "qsrmm": "비밀번호를 입력해 주세요",
+    "yxgsyw": "올바른 이메일 형식을 입력해 주세요",
+    "mmcdbnxysw": "비밀번호 길이는 4자 이상이어야 합니다",
+    "dlcg": "로그인 성공",
+    "remember": "나를 기억해",
+    "forgot": "비밀번호를 잊으셨나요?",
+    "submit": "로그인",
+    "noAccount": "계정이 없으신가요?",
+    "register": "지금 등록",
+    "phonePlaceholder": "전화 번호를 입력해 주세요",
+    "passwordPlaceholder": "비밀번호를 입력해 주세요"
+  },
+  "app": {
+    "title": "Stock PC 프로젝트",
+    "clickCount": "클릭 수",
+    "placeholder": "내용을 입력해 주세요"
+  },
+  "components": {
+    "elementPlus": "Element Plus 컴포넌트",
+    "vant": "Vant 컴포넌트",
+    "vantButton": "Vant 버튼"
+  },
+  "features": {
+    "vue": "Vue 3 + TypeScript",
+    "elementPlus": "Element Plus",
+    "vant": "Vant",
+    "tailwind": "Tailwind CSS"
+  }
+}

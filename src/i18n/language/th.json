@@ -1,0 +1,40 @@
+{
+  "login": {
+    "title": "ภาษาไทยเข้าสู่ระบบ",
+    "yhm": "ชื่อผู้ใช้",
+    "yx": "อีเมล",
+    "sjh": "หมายเลขโทรศัพท์",
+    "phone": "หมายเลขโทรศัพท์",
+    "password": "รหัสผ่าน",
+    "qsryhm": "กรุณากรอกชื่อผู้ใช้",
+    "qsryxdz": "กรุณากรอกที่อยู่อีเมล",
+    "qsrsjh": "กรุณากรอกหมายเลขโทรศัพท์",
+    "qsrmm": "กรุณากรอกรหัสผ่าน",
+    "yxgsyw": "กรุณากรอกรูปแบบอีเมลที่ถูกต้อง",
+    "mmcdbnxysw": "ความยาวรหัสผ่านต้องไม่น้อยกว่า 4 ตัวอักษร",
+    "dlcg": "เข้าสู่ระบบสำเร็จ",
+    "remember": "จดจำฉัน",
+    "forgot": "ลืมรหัสผ่าน?",
+    "submit": "เข้าสู่ระบบ",
+    "noAccount": "ไม่มีบัญชี?",
+    "register": "สมัครสมาชิกทันที",
+    "phonePlaceholder": "กรุณากรอกหมายเลขโทรศัพท์",
+    "passwordPlaceholder": "กรุณากรอกรหัสผ่าน"
+  },
+  "app": {
+    "title": "โปรเจกต์ Stock PC",
+    "clickCount": "จำนวนคลิก",
+    "placeholder": "กรุณากรอกเนื้อหา"
+  },
+  "components": {
+    "elementPlus": "คอมโพเนนต์ Element Plus",
+    "vant": "คอมโพเนนต์ Vant",
+    "vantButton": "ปุ่ม Vant"
+  },
+  "features": {
+    "vue": "Vue 3 + TypeScript",
+    "elementPlus": "Element Plus",
+    "vant": "Vant",
+    "tailwind": "Tailwind CSS"
+  }
+}

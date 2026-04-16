@@ -1,0 +1,40 @@
+{
+  "login": {
+    "title": "日本語ログイン",
+    "yhm": "ユーザー名",
+    "yx": "メールアドレス",
+    "sjh": "電話番号",
+    "phone": "電話番号",
+    "password": "パスワード",
+    "qsryhm": "ユーザー名を入力してください",
+    "qsryxdz": "メールアドレスを入力してください",
+    "qsrsjh": "電話番号を入力してください",
+    "qsrmm": "パスワードを入力してください",
+    "yxgsyw": "正しいメールアドレス形式を入力してください",
+    "mmcdbnxysw": "パスワードの長さは4文字以上にする必要があります",
+    "dlcg": "ログイン成功",
+    "remember": "私を覚えてください",
+    "forgot": "パスワードをお忘れですか？",
+    "submit": "ログイン",
+    "noAccount": "アカウントをお持ちでない方？",
+    "register": "今すぐ登録",
+    "phonePlaceholder": "電話番号を入力してください",
+    "passwordPlaceholder": "パスワードを入力してください"
+  },
+  "app": {
+    "title": "Stock PC プロジェクト",
+    "clickCount": "クリック数",
+    "placeholder": "コンテンツを入力してください"
+  },
+  "components": {
+    "elementPlus": "Element Plus コンポーネント",
+    "vant": "Vant コンポーネント",
+    "vantButton": "Vant ボタン"
+  },
+  "features": {
+    "vue": "Vue 3 + TypeScript",
+    "elementPlus": "Element Plus",
+    "vant": "Vant",
+    "tailwind": "Tailwind CSS"
+  }
+}

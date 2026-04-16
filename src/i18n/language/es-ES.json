@@ -1,0 +1,40 @@
+{
+  "login": {
+    "title": "Inicio de sesión",
+    "yhm": "Nombre de usuario",
+    "yx": "Correo electrónico",
+    "sjh": "Número de teléfono",
+    "phone": "Número de teléfono",
+    "password": "Contraseña",
+    "qsryhm": "Por favor ingrese nombre de usuario",
+    "qsryxdz": "Por favor ingrese dirección de correo electrónico",
+    "qsrsjh": "Por favor ingrese número de teléfono",
+    "qsrmm": "Por favor ingrese contraseña",
+    "yxgsyw": "Por favor ingrese un formato de correo válido",
+    "mmcdbnxysw": "La contraseña debe tener al menos 4 caracteres",
+    "dlcg": "Inicio de sesión exitoso",
+    "remember": "Recuérdame",
+    "forgot": "¿Olvidaste tu contraseña?",
+    "submit": "Iniciar sesión",
+    "noAccount": "¿No tienes una cuenta?",
+    "register": "Regístrate ahora",
+    "phonePlaceholder": "Por favor ingrese número de teléfono",
+    "passwordPlaceholder": "Por favor ingrese contraseña"
+  },
+  "app": {
+    "title": "Proyecto Stock PC",
+    "clickCount": "Número de clics",
+    "placeholder": "Por favor ingrese contenido"
+  },
+  "components": {
+    "elementPlus": "Componentes Element Plus",
+    "vant": "Componentes Vant",
+    "vantButton": "Botón Vant"
+  },
+  "features": {
+    "vue": "Vue 3 + TypeScript",
+    "elementPlus": "Element Plus",
+    "vant": "Vant",
+    "tailwind": "Tailwind CSS"
+  }
+}
